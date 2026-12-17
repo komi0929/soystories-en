@@ -86,6 +86,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/gluten-free-fukuoka.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/gluten-free-fukuoka-ko.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://en.soystories.cafe/gluten-free-fukuoka-zh-tw.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://en.soystories.cafe/gluten-free-fukuoka-zh-cn.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.soystories.jp/gluten-free-vegan-fukuoka-kyushu.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://en.soystories.cafe/gluten-free-fukuoka.html"/>
   </url>
@@ -95,6 +96,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/gluten-free-fukuoka.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/gluten-free-fukuoka-ko.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://en.soystories.cafe/gluten-free-fukuoka-zh-tw.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://en.soystories.cafe/gluten-free-fukuoka-zh-cn.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.soystories.jp/gluten-free-vegan-fukuoka-kyushu.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://en.soystories.cafe/gluten-free-fukuoka.html"/>
   </url>
@@ -104,6 +106,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/gluten-free-fukuoka.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/gluten-free-fukuoka-ko.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://en.soystories.cafe/gluten-free-fukuoka-zh-tw.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://en.soystories.cafe/gluten-free-fukuoka-zh-cn.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.soystories.jp/gluten-free-vegan-fukuoka-kyushu.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://en.soystories.cafe/gluten-free-fukuoka.html"/>
   </url>
@@ -148,5 +151,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/gluten-free-vegan-kyushu-japan.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.soystories.jp/gluten-free-vegan-fukuoka-kyushu.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://en.soystories.cafe/gluten-free-vegan-kyushu-japan.html"/>
+  </url>
+  <url>
+    <loc>https://en.soystories.cafe/gluten-free-fukuoka-zh-cn.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/gluten-free-fukuoka.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/gluten-free-fukuoka-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://en.soystories.cafe/gluten-free-fukuoka-zh-tw.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://en.soystories.cafe/gluten-free-fukuoka-zh-cn.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.soystories.jp/gluten-free-vegan-fukuoka-kyushu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.soystories.cafe/gluten-free-fukuoka.html"/>
   </url>
 </urlset>
