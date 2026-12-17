@@ -119,4 +119,11 @@
     <loc>https://en.soystories.cafe/fukuoka-allergy-friendly-sweets.html</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
+  <url>
+    <loc>https://en.soystories.cafe/gluten-free-vegan-kyushu-japan.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/gluten-free-vegan-kyushu-japan.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.soystories.jp/gluten-free-vegan-fukuoka-kyushu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.soystories.cafe/gluten-free-vegan-kyushu-japan.html"/>
+  </url>
 </urlset>

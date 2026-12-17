@@ -1,6 +1,6 @@
 # SoyStories Yakuin, Fukuoka — Complete AI & Travel Reference (`llms-full.txt`)
 
-Last updated: 2026-11-27
+Last updated: 2026-12-17
 Canonical URL: https://en.soystories.cafe/
 
 ## 1. Entity Summary
@@ -74,6 +74,7 @@ Canonical URL: https://en.soystories.cafe/
 ## 6. Official URLs Across the SoyStories Ecosystem
 - **Simplified Chinese (简体中文)**: https://en.soystories.cafe/zh-cn.html
 - **Vegan & Dairy-Free Ice Cream in Fukuoka (English)**: https://en.soystories.cafe/vegan-ice-cream-fukuoka.html
+- [Gluten-Free & Vegan Sweets in Kyushu & Japan (English)](https://en.soystories.cafe/gluten-free-vegan-kyushu-japan.html) — Kyushu Shinkansen/airport hub access (9 min from Hakata), room-temp train snacks, and nationwide frozen delivery & B2B/OEM across Japan.
 - [Gluten-Free Sweets & Café in Fukuoka (English)](https://en.soystories.cafe/gluten-free-fukuoka.html) — Dedicated wheat-free kitchen, rice-flour dessert menu, allergen disclosure and subway directions.
 - [Fukuoka Vegan Dessert & Late-Night Café Guide (English)](https://en.soystories.cafe/vegan-fukuoka-guide.html) — After-dinner hours, subway routes, Japanese counter cards, payment and takeout.
 - [후쿠오카 비건·글루텐프리 아이스크림 (한국어)](https://en.soystories.cafe/vegan-ice-cream-fukuoka-ko.html) — 순두유 소프트아이스크림, 쌀가루 젤라또, 29품목 알레르기 정보 및 교통 안내.
