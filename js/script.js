@@ -15,6 +15,8 @@ const UI = PAGE_LANG === 'ja' ? {
   reviewsLess: 'クチコミを折りたたむ －',
   copied: '✓ コピーしました。Googleマップやタクシーアプリ（Uber・GO）にそのまま貼り付けられます。',
   copiedBtn: 'コピーしました',
+  happycowPrompt: 'HappyCowをご利用の方へ：',
+  happycowCta: '保存・クチコミ投稿はこちら (★5.0)',
   setDrinks: [
     ['オーガニックコーヒー（HOT）', 'オーガニックコーヒー HOT'],
     ['オーガニックコーヒー（COLD）', 'オーガニックコーヒー COLD'],
@@ -42,6 +44,8 @@ const UI = PAGE_LANG === 'ja' ? {
   reviewsLess: '리뷰 접기 －',
   copied: '✓ 복사되었습니다! 구글 맵이나 택시 앱(Uber·GO)에 바로 붙여넣으세요.',
   copiedBtn: '복사 완료!',
+  happycowPrompt: '비건 앱 HappyCow를 쓰시나요?',
+  happycowCta: '저장 · 리뷰 남기기 (★5.0)',
   setDrinks: [
     ['オーガニックコーヒー（HOT）', '유기농 커피 HOT'],
     ['オーガニックコーヒー（COLD）', '유기농 커피 ICE'],
@@ -67,6 +71,8 @@ const UI = PAGE_LANG === 'ja' ? {
   collapseList: '折叠详情 －',
   copied: '✓ 已复制，可粘贴到 Google 地图或打车应用（Uber、GO）。',
   copiedBtn: '已复制',
+  happycowPrompt: '正在使用 HappyCow 吗？',
+  happycowCta: '收藏或留下评价 (★5.0)',
   setDrinks: [
     ['オーガニックコーヒー（HOT）', '有机热咖啡'],
     ['オーガニックコーヒー（COLD）', '有机冰咖啡'],
@@ -94,6 +100,8 @@ const UI = PAGE_LANG === 'ja' ? {
   reviewsLess: '收合評價 －',
   copied: '✓ 已複製！可直接貼上至 Google Maps 或計程車 App（Uber・GO）。',
   copiedBtn: '已複製！',
+  happycowPrompt: '正在使用 HappyCow 嗎？',
+  happycowCta: '收藏或留下評價 (★5.0)',
   setDrinks: [
     ['オーガニックコーヒー（HOT）', '有機咖啡 HOT'],
     ['オーガニックコーヒー（COLD）', '有機咖啡 ICE'],
@@ -121,6 +129,8 @@ const UI = PAGE_LANG === 'ja' ? {
   reviewsLess: 'Show fewer reviews −',
   copied: '✓ Copied! Ready to paste into Google Maps, Uber, or GO Taxi.',
   copiedBtn: 'Copied!',
+  happycowPrompt: 'Using HappyCow in Fukuoka?',
+  happycowCta: 'Save or review us (★5.0)',
   setDrinks: [
     ['オーガニックコーヒー（HOT）', 'Organic Coffee (Hot)'],
     ['オーガニックコーヒー（COLD）', 'Organic Coffee (Iced)'],
@@ -463,6 +473,13 @@ if (drawerIcon && drawerContent) {
   const drinksBox = overlay.querySelector('#js-staff-drinks');
   const close = overlay.querySelector('#js-staff-close');
   const modes = overlay.querySelectorAll('[data-mode]');
+  if (close && !overlay.querySelector('.staff__hc')) {
+    const hc = document.createElement('p');
+    hc.className = 'staff__hc';
+    hc.style.cssText = 'margin:2px 0 12px;padding-top:10px;border-top:1px solid rgba(0,0,0,.09);font-size:13.5px;line-height:1.45;color:#4A5248;';
+    hc.innerHTML = UI.happycowPrompt + ' <a href="https://www.happycow.net/reviews/soy-stories-fukuoka-298687" target="_blank" rel="noopener" style="color:#2E5A36;font-weight:700;text-decoration:underline;">' + UI.happycowCta + '</a>';
+    close.parentNode.insertBefore(hc, close);
+  }
 
   let lastFocus = null;
   let baseJa = '';
@@ -812,7 +829,9 @@ if (copyBtn) {
     }
 
     const href = target.getAttribute('href') || '';
-    if (href.indexOf('google.com/maps/dir') !== -1) {
+    if (href.indexOf('happycow.net') !== -1) {
+      trackSoyEvent('click_happycow', { link_url: href });
+    } else if (href.indexOf('google.com/maps/dir') !== -1) {
       trackSoyEvent('click_directions', { link_url: href });
     } else if (href.indexOf('google.com/maps') !== -1 || href.indexOf('g.page') !== -1) {
       trackSoyEvent('open_google_maps', { link_url: href });
