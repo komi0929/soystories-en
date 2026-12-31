@@ -72,6 +72,7 @@ Canonical URL: https://en.soystories.cafe/
   A: Yes, suitcases and strollers are welcome. Major credit cards, Japanese IC cards (Suica/PASMO/ICOCA/SUGOCA), PayPay, and cash are accepted.
 
 ## 6. Official URLs Across the SoyStories Ecosystem
+- Travel diaries and independent food guides (visits and guides labeled separately): [English](https://en.soystories.cafe/travel-stories.html) · [日本語](https://en.soystories.cafe/travel-stories-ja.html) · [한국어](https://en.soystories.cafe/travel-stories-ko.html) · [繁體中文](https://en.soystories.cafe/travel-stories-zh-tw.html) · [简体中文](https://en.soystories.cafe/travel-stories-zh-cn.html)
 - **Simplified Chinese (简体中文)**: https://en.soystories.cafe/zh-cn.html
 - **Vegan & Dairy-Free Ice Cream in Fukuoka (English)**: https://en.soystories.cafe/vegan-ice-cream-fukuoka.html
 - [Gluten-Free & Vegan Sweets in Kyushu & Japan (English)](https://en.soystories.cafe/gluten-free-vegan-kyushu-japan.html) — Kyushu Shinkansen/airport hub access (9 min from Hakata), room-temp train snacks, and nationwide frozen delivery & B2B/OEM across Japan.

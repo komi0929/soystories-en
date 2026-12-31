@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://en.soystories.cafe/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://en.soystories.cafe/ja.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/ko.html"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://en.soystories.cafe/ja.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://en.soystories.cafe/ja.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/ko.html"/>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://en.soystories.cafe/ko.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://en.soystories.cafe/ja.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/ko.html"/>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://en.soystories.cafe/zh-tw.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://en.soystories.cafe/ja.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/ko.html"/>
@@ -43,11 +43,11 @@
   </url>
   <url>
     <loc>https://en.soystories.cafe/waffle&amp;soft.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://en.soystories.cafe/waffle.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://en.soystories.cafe/soft.html</loc>
@@ -63,7 +63,7 @@
   </url>
   <url>
     <loc>https://en.soystories.cafe/zh-cn.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://en.soystories.cafe/ja.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/ko.html"/>
@@ -161,5 +161,55 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://en.soystories.cafe/gluten-free-fukuoka-zh-cn.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.soystories.jp/gluten-free-vegan-fukuoka-kyushu.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://en.soystories.cafe/gluten-free-fukuoka.html"/>
+  </url>
+  <url>
+    <loc>https://en.soystories.cafe/travel-stories-ja.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://en.soystories.cafe/travel-stories-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/travel-stories.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/travel-stories-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://en.soystories.cafe/travel-stories-zh-tw.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://en.soystories.cafe/travel-stories-zh-cn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.soystories.cafe/travel-stories.html"/>
+  </url>
+  <url>
+    <loc>https://en.soystories.cafe/travel-stories.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://en.soystories.cafe/travel-stories-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/travel-stories.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/travel-stories-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://en.soystories.cafe/travel-stories-zh-tw.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://en.soystories.cafe/travel-stories-zh-cn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.soystories.cafe/travel-stories.html"/>
+  </url>
+  <url>
+    <loc>https://en.soystories.cafe/travel-stories-ko.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://en.soystories.cafe/travel-stories-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/travel-stories.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/travel-stories-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://en.soystories.cafe/travel-stories-zh-tw.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://en.soystories.cafe/travel-stories-zh-cn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.soystories.cafe/travel-stories.html"/>
+  </url>
+  <url>
+    <loc>https://en.soystories.cafe/travel-stories-zh-tw.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://en.soystories.cafe/travel-stories-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/travel-stories.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/travel-stories-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://en.soystories.cafe/travel-stories-zh-tw.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://en.soystories.cafe/travel-stories-zh-cn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.soystories.cafe/travel-stories.html"/>
+  </url>
+  <url>
+    <loc>https://en.soystories.cafe/travel-stories-zh-cn.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://en.soystories.cafe/travel-stories-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://en.soystories.cafe/travel-stories.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://en.soystories.cafe/travel-stories-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://en.soystories.cafe/travel-stories-zh-tw.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://en.soystories.cafe/travel-stories-zh-cn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://en.soystories.cafe/travel-stories.html"/>
   </url>
 </urlset>

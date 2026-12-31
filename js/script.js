@@ -829,7 +829,13 @@ if (copyBtn) {
     }
 
     const href = target.getAttribute('href') || '';
-    if (href.indexOf('happycow.net') !== -1) {
+    if (target.hasAttribute('data-blog')) {
+      trackSoyEvent('click_travel_blog', {
+        article_id: target.dataset.blog, article_lang: target.hreflang,
+        page_lang: document.documentElement.lang, placement: target.classList.contains('pick') ? 'featured' : 'archive',
+        link_url: href
+      });
+    } else if (href.indexOf('happycow.net') !== -1) {
       trackSoyEvent('click_happycow', { link_url: href });
     } else if (href.indexOf('google.com/maps/dir') !== -1) {
       trackSoyEvent('click_directions', { link_url: href });
@@ -851,7 +857,7 @@ if (copyBtn) {
 // 6. Japanese-language hint: visitors whose browser is set to Japanese get a small link to the
 //    hand-written Japanese edition (otherwise the browser machine-translates the English/KO/ZH pages).
 (function () {
-  if (document.documentElement.lang === 'ja') return;
+  if (document.documentElement.lang === 'ja' || document.body.classList.contains('journal')) return;
   const langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
   if (!/^ja(-|$)/i.test(langs[0] || '')) return;
   try { if (sessionStorage.getItem('soy-ja-hint') === 'closed') return; } catch (e) {}
