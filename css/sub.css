@@ -140,3 +140,4 @@
 .visit__card .btn--dark { background: #fff; color: var(--green-d); }
 .visit__card .btn--outline { color: #fff; border-color: rgba(255,255,255,.6); }
 @media (min-width: 900px) { .visit__btns { display: flex; } }
+.block .press-link { margin: 18px 0 0; text-align: center; font-size: 15px; line-height: 1.6; }

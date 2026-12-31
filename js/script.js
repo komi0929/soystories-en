@@ -829,7 +829,13 @@ if (copyBtn) {
     }
 
     const href = target.getAttribute('href') || '';
-    if (target.hasAttribute('data-blog')) {
+    if (target.hasAttribute('data-media')) {
+      trackSoyEvent('click_travel_media', {
+        article_id: target.dataset.media, article_lang: target.hreflang,
+        page_lang: document.documentElement.lang, placement: target.closest('#press-archive') ? 'archive' : 'featured',
+        link_url: href
+      });
+    } else if (target.hasAttribute('data-blog')) {
       trackSoyEvent('click_travel_blog', {
         article_id: target.dataset.blog, article_lang: target.hreflang,
         page_lang: document.documentElement.lang, placement: target.classList.contains('pick') ? 'featured' : 'archive',

@@ -27,12 +27,12 @@
 .open { color: var(--brand); font-weight: 600; text-decoration: underline; }
 .pick:hover h3, .entry:hover strong { text-decoration: underline; text-underline-offset: .18em; }
 #archive { margin-top: clamp(28px,3vw,44px); }
-#archive summary { margin: 0 auto; min-height: 48px; display: flex; gap: 18px; align-items: center; justify-content: center; width: fit-content; min-width: 222px; max-width: 100%; border: 1px solid var(--brand); color: var(--brand); padding: 10px 22px; border-radius: var(--r-btn); font-weight: 600; list-style: none; cursor: pointer; }
-#archive summary::-webkit-details-marker { display: none; }
-#archive summary:hover { background: var(--surface); }
-#archive summary::after { content: ""; width: 9px; height: 9px; border: solid currentColor; border-width: 0 1.6px 1.6px 0; transform: translateY(-2px) rotate(45deg); }
-#archive[open] summary::after { transform: translateY(2px) rotate(225deg); }
-#archive:not([open]) .less, #archive[open] .more, .journal [hidden] { display: none; }
+:is(#archive, #press-archive) summary { margin: 0 auto; min-height: 48px; display: flex; gap: 18px; align-items: center; justify-content: center; width: fit-content; min-width: 222px; max-width: 100%; border: 1px solid var(--brand); color: var(--brand); padding: 10px 22px; border-radius: var(--r-btn); font-weight: 600; list-style: none; cursor: pointer; }
+:is(#archive, #press-archive) summary::-webkit-details-marker { display: none; }
+:is(#archive, #press-archive) summary:hover { background: var(--surface); }
+:is(#archive, #press-archive) summary::after { content: ""; width: 9px; height: 9px; border: solid currentColor; border-width: 0 1.6px 1.6px 0; transform: translateY(-2px) rotate(45deg); }
+:is(#archive, #press-archive)[open] summary::after { transform: translateY(2px) rotate(225deg); }
+:is(#archive, #press-archive):not([open]) .less, :is(#archive, #press-archive)[open] .more, .journal [hidden] { display: none; }
 .choose { margin: 32px 0 0; display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 12px; }
 .choose select { font: inherit; min-height: 44px; max-width: 100%; background: var(--page); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 6px; padding: 6px 12px; }
 #archive h2 { margin: 34px 0 6px; }
@@ -72,4 +72,34 @@
 @media (max-width: 350px) {
   .journal .hd__inner { justify-content: center; }
   .journal .hd nav { width: 100%; justify-content: space-around; }
+}
+
+/* Press and travel features share a disclosure style with the personal diaries. */
+.journal-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; margin-bottom: 14px; }
+.journal-head h2 { flex: 1 0 auto; max-width: 100%; margin: 0; }
+.journal-head a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; gap: 7px; font-weight: 600; }
+.press { margin-top: clamp(44px,6vw,80px); }
+.press h2 { font-size: clamp(24px,2.3vw,30px); margin-bottom: 10px; }
+.press-lead { color: var(--muted); font-size: 16px; margin-bottom: 20px; }
+.press ul { list-style: none; padding: 0; border-top: 1px solid var(--line); }
+.press li { border-bottom: 1px solid var(--line); }
+.press-item { display: grid; grid-template-columns: minmax(165px,22%) minmax(0,1fr) auto; gap: 30px; align-items: center; text-decoration: none; color: var(--ink); padding: 24px 0; }
+.press-by { display: grid; gap: 5px; color: var(--brand); font-size: 17px; font-weight: 700; }
+.press-by span { color: var(--muted); font-size: 14px; font-weight: 400; }
+.press-copy { line-height: 1.75; font-size: 16px; }
+.press-copy strong { display: block; margin: 0 0 5px; color: var(--brand-d); font: 600 21px/1.4 var(--serif); }
+.press .open { font-size: 14px; }
+.press-item:hover .press-by bdi, .press-item:hover strong { text-decoration: underline; }
+.press li:target { background-color: var(--surface); box-shadow: 12px 0 var(--surface), -12px 0 var(--surface); }
+#press-archive { margin-top: 24px; }
+#press-archive ul { margin-top: 24px; }
+#press-archive .press-item { padding: 18px 0; }
+@media (max-width: 800px) {
+  .journal-head { gap: 0 8px; }
+  .journal-head h2 { font-size: 19px; gap: 8px; }
+  .journal-head a { font-size: 14px; }
+  .press-item { grid-template-columns: 1fr; gap: 9px; padding: 20px 0; }
+  .press-by { display: flex; gap: 4px 12px; flex-wrap: wrap; justify-content: space-between; align-items: baseline; font-size: 16px; }
+  .press-copy strong { font-size: 19px; }
+  .press .open { justify-self: end; }
 }
